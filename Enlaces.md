@@ -1,0 +1,1 @@
+http://tecnato.com/teclas-calientes-o-atajos-del-teclado-en-netbeans/
