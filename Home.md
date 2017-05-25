@@ -8,3 +8,5 @@ Podría mantener fijos los botones para que fuesen cambiando solo las preguntas.
 ¿Puedo crear una unica vez un botón? Si, hacerlo como con el btnBuscar Hasta ahora los tengo que definir cada vez que los implemento en un HBox pues si no solo se queda en el último. NO, sigo teniendo que definirlo o llamarlo cada vez que lo utilizo para poderlo hacer mas de una vez
 
 **Hacer que al pulsar ENTER se pulse el botón**
+
+**Borrar la seleccion en los RadioButtons al pasar de pregunta**
