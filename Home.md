@@ -9,4 +9,6 @@ Podría mantener fijos los botones para que fuesen cambiando solo las preguntas.
 
 **Hacer que al pulsar ENTER se pulse el botón**
 
-**Borrar la seleccion en los RadioButtons al pasar de pregunta**
+Borrar la seleccion en los RadioButtons al pasar de pregunta. Hecho
+
+**Me quedé haciendo la llamada a la base de datos para obtener los registros con nivel 0. Necesito haber contado primero cuántos hay -> primero hacer el conteo**
