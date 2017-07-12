@@ -7,3 +7,7 @@ http://carloszuluaga.wikidot.com/articulos:manejo-de-fechas-en-java-i
 http://javafxportal.blogspot.com.es/2012/03/date-format-example.html
 
 http://es.wikihow.com/comparar-dos-fechas-en-Java
+
+http://www.lawebdelprogramador.com/codigo/Java/3676-Diferencia-de-dias-entre-dos-fechas.html
+
+https://docs.oracle.com/javase/tutorial/collections/implementations/list.html
